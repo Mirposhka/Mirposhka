@@ -10,7 +10,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 BS Information Technology Graduate (2025)
+- 🎓 BS Information Technology Graduate
 - 🌱 Currently learning **Advanced Full Stack Development**
 - 🚀 Building Web & Mobile Applications
 - 🔍 Seeking **Junior Full Stack Developer** opportunities
